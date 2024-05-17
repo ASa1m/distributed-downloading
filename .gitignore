@@ -1,2 +1,4 @@
 *.mp4
 /parts
+config.bat
+node_modules
